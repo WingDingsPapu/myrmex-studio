@@ -1,0 +1,14 @@
+{
+  "version": "0.9.0-beta.1",
+  "codename": "Myrmex Studio Public Beta · Arquitectura Limpia & Perfiles Aislados",
+  "channel": "beta",
+  "released_at": "2026-12-03",
+  "repo": "WingDingsPapu/myrmex-studio",
+  "changelog": [
+    "Arquitectura limpia en paquete Python estandar myrmex/ (core, ui, skills, gates, cli)",
+    "Cero cuentas pre-conectadas al instalar: API keys y CLIs locales (Antigravity, Claude, Codex, Ollama) son 100% opt-in por perfil",
+    "Almacenamiento privado aislado fuera del repositorio en %LOCALAPPDATA%\\MyrmexStudio (o ~/.myrmex-studio)",
+    "Boveda de credenciales cifrada con Windows DPAPI y conexiones SQLite con cierre automatico",
+    "Auto-updater conectado a GitHub Releases (WingDingsPapu/myrmex-studio) y guardia anti-fugas en scripts/security_guard.py"
+  ]
+}

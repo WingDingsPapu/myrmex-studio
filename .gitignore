@@ -1,0 +1,34 @@
+# Datos locales y perfiles de usuario (nunca se versionan)
+runtime/
+data/
+profiles/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.enc
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Caches, entornos y compilados
+.agent_cache/
+.myrmex/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.spec
+*.egg-info/
+*.bak
+*.log
+*.zip

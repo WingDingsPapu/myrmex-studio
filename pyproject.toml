@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "myrmex-studio"
+version = "0.9.0b1"
+description = "Orquestador multi-agente autonomo con Studio Web, aislamiento multi-perfil y auto-actualizaciones."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "WingDingsPapu"}]
+
+[project.scripts]
+myrmex = "myrmex.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["myrmex*"]
